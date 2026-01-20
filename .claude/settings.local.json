@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xcodebuild:*)",
+      "Bash(open:*)",
+      "Bash(xcrun simctl spawn:*)",
+      "Bash(xcrun simctl terminate:*)",
+      "Bash(xcrun simctl install:*)",
+      "Bash(xcrun simctl launch:*)",
+      "Bash(xcrun simctl io:*)",
+      "Bash(xcrun simctl:*)",
+      "Bash(osascript:*)"
+    ]
+  }
+}

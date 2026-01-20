@@ -1,0 +1,682 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A100000000000001 /* DiamondDynastyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000000000001 /* DiamondDynastyApp.swift */; };
+		A100000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000000000002 /* ContentView.swift */; };
+		A100000000000003 /* GameStateManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000000000003 /* GameStateManager.swift */; };
+		A100000000000004 /* AppColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000000000004 /* AppColors.swift */; };
+		A100000000000005 /* ComponentStyles.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000000000005 /* ComponentStyles.swift */; };
+		A100000000000006 /* TeamColorScheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000000000006 /* TeamColorScheme.swift */; };
+		A100000000000007 /* Typography.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000000000007 /* Typography.swift */; };
+		A100000000000008 /* Conference.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000000000008 /* Conference.swift */; };
+		A100000000000009 /* Enums.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000000000009 /* Enums.swift */; };
+		A10000000000000A /* Game.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000A /* Game.swift */; };
+		A10000000000000B /* Pitcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000B /* Pitcher.swift */; };
+		A10000000000000C /* Player.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000C /* Player.swift */; };
+		A10000000000000D /* PositionPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000D /* PositionPlayer.swift */; };
+		A10000000000000E /* Prospect.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000E /* Prospect.swift */; };
+		A10000000000000F /* Season.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000F /* Season.swift */; };
+		A100000000000010 /* Team.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000000000010 /* Team.swift */; };
+		A100000000000011 /* DataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000000000011 /* DataManager.swift */; };
+		A100000000000012 /* NameGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000000000012 /* NameGenerator.swift */; };
+		A100000000000013 /* PlayerGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000000000013 /* PlayerGenerator.swift */; };
+		A100000000000014 /* PersistenceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000000000014 /* PersistenceController.swift */; };
+		A100000000000015 /* BaseballSimulationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000000000015 /* BaseballSimulationEngine.swift */; };
+		A100000000000016 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000000000016 /* Constants.swift */; };
+		A100000000000017 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000000000017 /* Extensions.swift */; };
+		A100000000000018 /* GameViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000000000018 /* GameViewModel.swift */; };
+		A100000000000019 /* RecruitingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000000000019 /* RecruitingViewModel.swift */; };
+		A10000000000001A /* RosterViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000001A /* RosterViewModel.swift */; };
+		A10000000000001B /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000001B /* HomeView.swift */; };
+		A10000000000001C /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000001C /* MainTabView.swift */; };
+		A10000000000001D /* ProspectDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000001D /* ProspectDetailView.swift */; };
+		A10000000000001E /* RecruitingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000001E /* RecruitingView.swift */; };
+		A10000000000001F /* PitcherDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000001F /* PitcherDetailView.swift */; };
+		A100000000000020 /* PlayerDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000000000020 /* PlayerDetailView.swift */; };
+		A100000000000021 /* RosterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000000000021 /* RosterView.swift */; };
+		A100000000000022 /* ScheduleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000000000022 /* ScheduleView.swift */; };
+		A100000000000023 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000000000023 /* SettingsView.swift */; };
+		A100000000000024 /* TeamSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000000000024 /* TeamSelectionView.swift */; };
+		A100000000000025 /* WelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000000000025 /* WelcomeView.swift */; };
+		A100000000000026 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B100000000000026 /* Assets.xcassets */; };
+		A100000000000027 /* DiamondDynasty.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = B100000000000027 /* DiamondDynasty.xcdatamodeld */; };
+		A10000000000002A /* ScheduleGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000002A /* ScheduleGenerator.swift */; };
+		A10000000000002B /* StandingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000002B /* StandingsView.swift */; };
+		A10000000000002C /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000002C /* StatsView.swift */; };
+		A10000000000002D /* SeasonManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000002D /* SeasonManager.swift */; };
+		A10000000000002E /* OffseasonManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000002E /* OffseasonManager.swift */; };
+		A10000000000002F /* TournamentGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000002F /* TournamentGenerator.swift */; };
+		A100000000000030 /* OffseasonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000000000030 /* OffseasonView.swift */; };
+		A100000000000031 /* LeagueView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000000000031 /* LeagueView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B100000000000000 /* DiamondDynasty.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DiamondDynasty.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B100000000000001 /* DiamondDynastyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiamondDynastyApp.swift; sourceTree = "<group>"; };
+		B100000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B100000000000003 /* GameStateManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameStateManager.swift; sourceTree = "<group>"; };
+		B100000000000004 /* AppColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppColors.swift; sourceTree = "<group>"; };
+		B100000000000005 /* ComponentStyles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComponentStyles.swift; sourceTree = "<group>"; };
+		B100000000000006 /* TeamColorScheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TeamColorScheme.swift; sourceTree = "<group>"; };
+		B100000000000007 /* Typography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Typography.swift; sourceTree = "<group>"; };
+		B100000000000008 /* Conference.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Conference.swift; sourceTree = "<group>"; };
+		B100000000000009 /* Enums.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Enums.swift; sourceTree = "<group>"; };
+		B10000000000000A /* Game.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Game.swift; sourceTree = "<group>"; };
+		B10000000000000B /* Pitcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pitcher.swift; sourceTree = "<group>"; };
+		B10000000000000C /* Player.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Player.swift; sourceTree = "<group>"; };
+		B10000000000000D /* PositionPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PositionPlayer.swift; sourceTree = "<group>"; };
+		B10000000000000E /* Prospect.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Prospect.swift; sourceTree = "<group>"; };
+		B10000000000000F /* Season.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Season.swift; sourceTree = "<group>"; };
+		B100000000000010 /* Team.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Team.swift; sourceTree = "<group>"; };
+		B100000000000011 /* DataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataManager.swift; sourceTree = "<group>"; };
+		B100000000000012 /* NameGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NameGenerator.swift; sourceTree = "<group>"; };
+		B100000000000013 /* PlayerGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerGenerator.swift; sourceTree = "<group>"; };
+		B100000000000014 /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceController.swift; sourceTree = "<group>"; };
+		B100000000000015 /* BaseballSimulationEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseballSimulationEngine.swift; sourceTree = "<group>"; };
+		B100000000000016 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		B100000000000017 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		B100000000000018 /* GameViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewModel.swift; sourceTree = "<group>"; };
+		B100000000000019 /* RecruitingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecruitingViewModel.swift; sourceTree = "<group>"; };
+		B10000000000001A /* RosterViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RosterViewModel.swift; sourceTree = "<group>"; };
+		B10000000000001B /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		B10000000000001C /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		B10000000000001D /* ProspectDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProspectDetailView.swift; sourceTree = "<group>"; };
+		B10000000000001E /* RecruitingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecruitingView.swift; sourceTree = "<group>"; };
+		B10000000000001F /* PitcherDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PitcherDetailView.swift; sourceTree = "<group>"; };
+		B100000000000020 /* PlayerDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerDetailView.swift; sourceTree = "<group>"; };
+		B100000000000021 /* RosterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RosterView.swift; sourceTree = "<group>"; };
+		B100000000000022 /* ScheduleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleView.swift; sourceTree = "<group>"; };
+		B100000000000023 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B100000000000024 /* TeamSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TeamSelectionView.swift; sourceTree = "<group>"; };
+		B100000000000025 /* WelcomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeView.swift; sourceTree = "<group>"; };
+		B100000000000026 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B100000000000028 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B100000000000029 /* DiamondDynasty.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = DiamondDynasty.xcdatamodel; sourceTree = "<group>"; };
+		B10000000000002A /* ScheduleGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleGenerator.swift; sourceTree = "<group>"; };
+		B10000000000002B /* StandingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StandingsView.swift; sourceTree = "<group>"; };
+		B10000000000002C /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		B10000000000002D /* SeasonManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeasonManager.swift; sourceTree = "<group>"; };
+		B10000000000002E /* OffseasonManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OffseasonManager.swift; sourceTree = "<group>"; };
+		B10000000000002F /* TournamentGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TournamentGenerator.swift; sourceTree = "<group>"; };
+		B100000000000030 /* OffseasonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OffseasonView.swift; sourceTree = "<group>"; };
+		B100000000000031 /* LeagueView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeagueView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C100000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D100000000000001 = {
+			isa = PBXGroup;
+			children = (
+				D100000000000002 /* DiamondDynasty */,
+				D100000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D100000000000002 /* DiamondDynasty */ = {
+			isa = PBXGroup;
+			children = (
+				D100000000000004 /* App */,
+				D100000000000005 /* Models */,
+				D100000000000006 /* Views */,
+				D10000000000000C /* ViewModels */,
+				D10000000000000D /* Services */,
+				D100000000000011 /* DesignSystem */,
+				D100000000000012 /* Utilities */,
+				D100000000000013 /* Resources */,
+			);
+			path = DiamondDynasty;
+			sourceTree = "<group>";
+		};
+		D100000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B100000000000000 /* DiamondDynasty.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D100000000000004 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B100000000000001 /* DiamondDynastyApp.swift */,
+				B100000000000002 /* ContentView.swift */,
+				B100000000000003 /* GameStateManager.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		D100000000000005 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B100000000000008 /* Conference.swift */,
+				B100000000000009 /* Enums.swift */,
+				B10000000000000A /* Game.swift */,
+				B10000000000000B /* Pitcher.swift */,
+				B10000000000000C /* Player.swift */,
+				B10000000000000D /* PositionPlayer.swift */,
+				B10000000000000E /* Prospect.swift */,
+				B10000000000000F /* Season.swift */,
+				B100000000000010 /* Team.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		D100000000000006 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000001C /* MainTabView.swift */,
+				B100000000000024 /* TeamSelectionView.swift */,
+				B100000000000025 /* WelcomeView.swift */,
+				B100000000000030 /* OffseasonView.swift */,
+				D100000000000007 /* Home */,
+				D100000000000008 /* Roster */,
+				D100000000000009 /* Schedule */,
+				D10000000000000A /* Recruiting */,
+				D10000000000000B /* Settings */,
+				D100000000000014 /* Standings */,
+				D100000000000015 /* Stats */,
+				D100000000000016 /* League */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		D100000000000007 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000001B /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		D100000000000008 /* Roster */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000001F /* PitcherDetailView.swift */,
+				B100000000000020 /* PlayerDetailView.swift */,
+				B100000000000021 /* RosterView.swift */,
+			);
+			path = Roster;
+			sourceTree = "<group>";
+		};
+		D100000000000009 /* Schedule */ = {
+			isa = PBXGroup;
+			children = (
+				B100000000000022 /* ScheduleView.swift */,
+			);
+			path = Schedule;
+			sourceTree = "<group>";
+		};
+		D10000000000000A /* Recruiting */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000001D /* ProspectDetailView.swift */,
+				B10000000000001E /* RecruitingView.swift */,
+			);
+			path = Recruiting;
+			sourceTree = "<group>";
+		};
+		D10000000000000B /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				B100000000000023 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		D10000000000000C /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				B100000000000018 /* GameViewModel.swift */,
+				B100000000000019 /* RecruitingViewModel.swift */,
+				B10000000000001A /* RosterViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		D10000000000000D /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B100000000000011 /* DataManager.swift */,
+				B10000000000002D /* SeasonManager.swift */,
+				B10000000000002E /* OffseasonManager.swift */,
+				B10000000000002F /* TournamentGenerator.swift */,
+				D10000000000000E /* Generation */,
+				D10000000000000F /* Persistence */,
+				D100000000000010 /* Simulation */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		D10000000000000E /* Generation */ = {
+			isa = PBXGroup;
+			children = (
+				B100000000000012 /* NameGenerator.swift */,
+				B100000000000013 /* PlayerGenerator.swift */,
+			);
+			path = Generation;
+			sourceTree = "<group>";
+		};
+		D10000000000000F /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				B100000000000014 /* PersistenceController.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		D100000000000010 /* Simulation */ = {
+			isa = PBXGroup;
+			children = (
+				B100000000000015 /* BaseballSimulationEngine.swift */,
+				B10000000000002A /* ScheduleGenerator.swift */,
+			);
+			path = Simulation;
+			sourceTree = "<group>";
+		};
+		D100000000000011 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				B100000000000004 /* AppColors.swift */,
+				B100000000000005 /* ComponentStyles.swift */,
+				B100000000000006 /* TeamColorScheme.swift */,
+				B100000000000007 /* Typography.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		D100000000000012 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				B100000000000016 /* Constants.swift */,
+				B100000000000017 /* Extensions.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		D100000000000013 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B100000000000026 /* Assets.xcassets */,
+				B100000000000027 /* DiamondDynasty.xcdatamodeld */,
+				B100000000000028 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		D100000000000014 /* Standings */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000002B /* StandingsView.swift */,
+			);
+			path = Standings;
+			sourceTree = "<group>";
+		};
+		D100000000000015 /* Stats */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000002C /* StatsView.swift */,
+			);
+			path = Stats;
+			sourceTree = "<group>";
+		};
+		D100000000000016 /* League */ = {
+			isa = PBXGroup;
+			children = (
+				B100000000000031 /* LeagueView.swift */,
+			);
+			path = League;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E100000000000001 /* DiamondDynasty */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F100000000000003 /* Build configuration list for PBXNativeTarget "DiamondDynasty" */;
+			buildPhases = (
+				C100000000000002 /* Sources */,
+				C100000000000001 /* Frameworks */,
+				C100000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DiamondDynasty;
+			productName = DiamondDynasty;
+			productReference = B100000000000000 /* DiamondDynasty.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E100000000000002 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 2610;
+				TargetAttributes = {
+					E100000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = F100000000000001 /* Build configuration list for PBXProject "DiamondDynasty" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D100000000000001;
+			productRefGroup = D100000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E100000000000001 /* DiamondDynasty */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C100000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A100000000000026 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C100000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A100000000000001 /* DiamondDynastyApp.swift in Sources */,
+				A100000000000002 /* ContentView.swift in Sources */,
+				A100000000000003 /* GameStateManager.swift in Sources */,
+				A100000000000004 /* AppColors.swift in Sources */,
+				A100000000000005 /* ComponentStyles.swift in Sources */,
+				A100000000000006 /* TeamColorScheme.swift in Sources */,
+				A100000000000007 /* Typography.swift in Sources */,
+				A100000000000008 /* Conference.swift in Sources */,
+				A100000000000009 /* Enums.swift in Sources */,
+				A10000000000000A /* Game.swift in Sources */,
+				A10000000000000B /* Pitcher.swift in Sources */,
+				A10000000000000C /* Player.swift in Sources */,
+				A10000000000000D /* PositionPlayer.swift in Sources */,
+				A10000000000000E /* Prospect.swift in Sources */,
+				A10000000000000F /* Season.swift in Sources */,
+				A100000000000010 /* Team.swift in Sources */,
+				A100000000000011 /* DataManager.swift in Sources */,
+				A100000000000012 /* NameGenerator.swift in Sources */,
+				A100000000000013 /* PlayerGenerator.swift in Sources */,
+				A100000000000014 /* PersistenceController.swift in Sources */,
+				A100000000000015 /* BaseballSimulationEngine.swift in Sources */,
+				A10000000000002A /* ScheduleGenerator.swift in Sources */,
+				A100000000000016 /* Constants.swift in Sources */,
+				A100000000000017 /* Extensions.swift in Sources */,
+				A100000000000018 /* GameViewModel.swift in Sources */,
+				A100000000000019 /* RecruitingViewModel.swift in Sources */,
+				A10000000000001A /* RosterViewModel.swift in Sources */,
+				A10000000000001B /* HomeView.swift in Sources */,
+				A10000000000001C /* MainTabView.swift in Sources */,
+				A10000000000001D /* ProspectDetailView.swift in Sources */,
+				A10000000000001E /* RecruitingView.swift in Sources */,
+				A10000000000001F /* PitcherDetailView.swift in Sources */,
+				A100000000000020 /* PlayerDetailView.swift in Sources */,
+				A100000000000021 /* RosterView.swift in Sources */,
+				A100000000000022 /* ScheduleView.swift in Sources */,
+				A100000000000023 /* SettingsView.swift in Sources */,
+				A100000000000024 /* TeamSelectionView.swift in Sources */,
+				A100000000000025 /* WelcomeView.swift in Sources */,
+				A10000000000002B /* StandingsView.swift in Sources */,
+				A10000000000002C /* StatsView.swift in Sources */,
+				A10000000000002D /* SeasonManager.swift in Sources */,
+				A10000000000002E /* OffseasonManager.swift in Sources */,
+				A10000000000002F /* TournamentGenerator.swift in Sources */,
+				A100000000000030 /* OffseasonView.swift in Sources */,
+				A100000000000031 /* LeagueView.swift in Sources */,
+				A100000000000027 /* DiamondDynasty.xcdatamodeld in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		F100000000000004 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F100000000000005 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F100000000000006 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DiamondDynasty/Resources/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.diamonddynasty.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F100000000000007 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DiamondDynasty/Resources/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.diamonddynasty.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F100000000000001 /* Build configuration list for PBXProject "DiamondDynasty" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F100000000000004 /* Debug */,
+				F100000000000005 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F100000000000003 /* Build configuration list for PBXNativeTarget "DiamondDynasty" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F100000000000006 /* Debug */,
+				F100000000000007 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		B100000000000027 /* DiamondDynasty.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				B100000000000029 /* DiamondDynasty.xcdatamodel */,
+			);
+			currentVersion = B100000000000029 /* DiamondDynasty.xcdatamodel */;
+			path = DiamondDynasty.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = E100000000000002 /* Project object */;
+}
